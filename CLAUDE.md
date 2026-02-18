@@ -173,7 +173,9 @@ After updating any wiki page, commit and push:
 
 ### Wiki Page Template
 
-Use this template when creating new feature pages:
+Use this template when creating new roadmap feature pages. The first line is a breadcrumb linking back to the Roadmap:
+
+    [[Home]] · [[Roadmap]]
 
     **Status:** Idea | **Priority:** Medium
     **Roadmap:** [[Roadmap]] | **Parent:** —
@@ -208,7 +210,9 @@ Use this template when creating new feature pages:
 
 ### Feature Documentation Template
 
-When a feature is merged and reaches Merge Approved, document it in the appropriate Features wiki. Use this template:
+When a feature is merged and reaches Merge Approved, document it in the appropriate Features wiki. Add it to `Features.md` and create a page using this template. The first line is a breadcrumb:
+
+    [[Home]] · [[Features]]
 
     # Feature: <Name>
 

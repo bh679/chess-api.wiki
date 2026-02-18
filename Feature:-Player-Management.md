@@ -1,3 +1,5 @@
+[[Home]] · [[Features]]
+
 # Feature: Player Management
 
 **Status:** Implemented | **Module:** `routes/games.js`, `db.js` | **Category:** Game Management API

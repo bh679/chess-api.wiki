@@ -1,3 +1,5 @@
+[[Home]] · [[Features]]
+
 # Feature: Public Games
 
 **Status:** Implemented | **Module:** `routes/games.js`, `db.js` | **Category:** Game Listing & Discovery

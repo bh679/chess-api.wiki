@@ -1,3 +1,5 @@
+[[Home]] · [[Features]]
+
 # Feature: SQLite Database
 
 **Status:** Implemented | **Module:** `db.js` | **Category:** Server Infrastructure

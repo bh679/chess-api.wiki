@@ -1,3 +1,5 @@
+[[Home]] · [[Features]]
+
 # Feature: Express Server
 
 **Status:** Implemented | **Module:** `index.js` | **Category:** Server Infrastructure

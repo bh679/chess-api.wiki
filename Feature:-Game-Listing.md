@@ -1,3 +1,5 @@
+[[Home]] · [[Features]]
+
 # Feature: Game Listing
 
 **Status:** Implemented | **Module:** `routes/games.js`, `db.js` | **Category:** Game Listing & Discovery
