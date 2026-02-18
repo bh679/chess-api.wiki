@@ -1,0 +1,17 @@
+# Features
+
+Comprehensive documentation of all implemented features in the chess-api server.
+
+## Server Infrastructure
+- [[Feature: Express Server]] — HTTP server configuration, middleware, and health endpoint
+- [[Feature: SQLite Database]] — database schema, WAL mode, and migration system
+
+## Game Management API
+- [[Feature: Game CRUD]] — create, read, update, and delete game records
+- [[Feature: Move Recording]] — idempotent move storage with FEN positions
+- [[Feature: Game Results]] — record game outcomes and reasons
+- [[Feature: Player Management]] — player metadata and name updates
+
+## Game Listing & Discovery
+- [[Feature: Game Listing]] — paginated game lists with filtering
+- [[Feature: Public Games]] — browse all games without authentication

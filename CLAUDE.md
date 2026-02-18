@@ -145,9 +145,16 @@ The Roadmap Agent must never leave the user assigned when no action is needed fr
 
 ### Tracking
 Update project board statuses as work progresses through the lifecycle:
-- **Idea** → **Planned** → **Approved** → **In Development** → **Testing** → **Merge Approved** → **Done**
+- **Idea** → **Planned** → **Approved** → **In Development** → **Testing** → **Merge Approved** → (document in Features wiki) → **Done**
 
-The project board is the primary tracking system. Update wiki pages when features reach stable milestones (Planned, Done).
+The project board is the primary tracking system. Update wiki pages when features reach stable milestones (Planned, Merge Approved, Done).
+
+When a feature reaches **Merge Approved** (PR merged, before marking Done):
+1. Add or update the feature's page in the appropriate **Features** wiki:
+   - Client features → `Features.md` index + `Feature: <Name>.md` page in the **Chess wiki**
+   - Server features → `Features.md` index + `Feature: <Name>.md` page in the **chess-api wiki**
+   - Cross-repo features → pages in both wikis
+2. Each feature page should follow the feature documentation template (see Templates below)
 
 When a feature reaches **Done**:
 1. Close the GitHub Issue — verify it was auto-closed by the PR merge; if not, close it manually
@@ -198,6 +205,38 @@ Use this template when creating new feature pages:
 
     ### chess-api (server)
     - `routes/file.js` — what changes
+
+### Feature Documentation Template
+
+When a feature is merged and reaches Merge Approved, document it in the appropriate Features wiki. Use this template:
+
+    # Feature: <Name>
+
+    **Status:** Implemented | **Module:** `<primary file(s)>` | **Category:** <category>
+
+    ## Overview
+
+    <1–3 sentence description of what this feature does and why it exists.>
+
+    ## User-Facing Behaviour
+
+    <Bullet list of what the user sees and can do. Focus on observable behaviour, not implementation.>
+
+    ## Technical Details
+
+    ### File: `<primary file>`
+
+    <Key classes, methods, and their purposes. Use tables for clarity.>
+
+    <Important algorithms, data structures, or patterns worth documenting.>
+
+    ## Configuration
+
+    <Settings, defaults, and storage locations. Use a table if multiple settings.>
+
+    ## Integration
+
+    <Which other modules this feature interacts with and how.>
 
 ### Approval Template
 
