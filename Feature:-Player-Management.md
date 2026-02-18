@@ -1,4 +1,4 @@
-[[Home]] · [[Features]]
+[[Home]] · [[Features]] · Player Management
 
 # Feature: Player Management
 

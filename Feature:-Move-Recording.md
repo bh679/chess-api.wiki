@@ -1,4 +1,4 @@
-[[Home]] · [[Features]]
+[[Home]] · [[Features]] · Move Recording
 
 # Feature: Move Recording
 

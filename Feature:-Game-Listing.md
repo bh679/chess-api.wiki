@@ -1,4 +1,4 @@
-[[Home]] · [[Features]]
+[[Home]] · [[Features]] · Game Listing
 
 # Feature: Game Listing
 

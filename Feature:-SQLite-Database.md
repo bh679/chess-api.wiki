@@ -1,4 +1,4 @@
-[[Home]] · [[Features]]
+[[Home]] · [[Features]] · SQLite Database
 
 # Feature: SQLite Database
 
