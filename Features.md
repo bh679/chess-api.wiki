@@ -17,3 +17,6 @@ Comprehensive documentation of all implemented features in the chess-api server.
 ## Game Listing & Discovery
 - [[Feature: Game Listing]] — paginated game lists with filtering
 - [[Feature: Public Games]] — browse all games without authentication
+
+## Client Serving
+- [[Feature: SPA Catch-All]] — serve index.html for non-API paths in dev mode, enabling client-side routing
