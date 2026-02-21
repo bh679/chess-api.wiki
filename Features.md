@@ -18,5 +18,8 @@ Comprehensive documentation of all implemented features in the chess-api server.
 - [[Feature: Game Listing]] — paginated game lists with filtering
 - [[Feature: Public Games]] — browse all games without authentication
 
+## Security Headers
+- [[Feature: COOP-COEP Headers]] — Cross-Origin headers for SharedArrayBuffer support (Fairy-Stockfish)
+
 ## Client Serving
 - [[Feature: SPA Catch-All]] — serve index.html for non-API paths in dev mode, enabling client-side routing
