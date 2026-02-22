@@ -21,5 +21,8 @@ Comprehensive documentation of all implemented features in the chess-api server.
 ## Security Headers
 - [[Feature: COOP-COEP Headers]] — Cross-Origin headers for SharedArrayBuffer support (Fairy-Stockfish)
 
+## Real-time Communication
+- [[Feature: Live Multiplayer]] — WebSocket server for real-time multiplayer chess with room management, matchmaking, and server-authoritative game state
+
 ## Client Serving
 - [[Feature: SPA Catch-All]] — serve index.html for non-API paths in dev mode, enabling client-side routing
