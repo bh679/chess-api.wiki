@@ -24,5 +24,8 @@ Comprehensive documentation of all implemented features in the chess-api server.
 ## Real-time Communication
 - [[Feature: Live Multiplayer]] — WebSocket server for real-time multiplayer chess with room management, matchmaking, and server-authoritative game state
 
+## User Management
+- [[Feature: User Accounts]] — local auth (bcrypt + JWT), user profiles with Glicko-2 ratings, friends system, settings sync, game-to-user linking
+
 ## Client Serving
 - [[Feature: SPA Catch-All]] — serve index.html for non-API paths in dev mode, enabling client-side routing
