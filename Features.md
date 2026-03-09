@@ -28,6 +28,7 @@ Comprehensive documentation of all implemented features in the chess-api server.
 - [[Feature: Shared Review Relay]] — WebSocket relay for post-game shared review: navigation sync, peer annotation arrows, and collaborative analysis
 - [[Feature: Chess960 Multiplayer]] — server-side Chess960 FEN generation for multiplayer games with preference-based matchmaking
 - [[Feature: Random Color Assignment]] — randomly assign white/black when the second player joins a private room (50/50)
+- [[Feature: ICE Servers Endpoint]] — `GET /api/chess/ice-servers` returns STUN servers by default; with `TURN_SECRET`+`TURN_URL` env vars, generates short-lived HMAC-SHA1 TURN credentials (coturn REST API format) for NAT traversal
 
 ## User Management
 - [[Feature: User Accounts]] — local auth (bcrypt + JWT), user profiles with Glicko-2 ratings, friends system, settings sync, game-to-user linking
