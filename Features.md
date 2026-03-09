@@ -27,6 +27,7 @@ Comprehensive documentation of all implemented features in the chess-api server.
 - [[Feature: Active Games & Pending Challenges]] — per-session room tracking, 30-minute grace period, REST and WebSocket APIs for listing and cancelling rooms
 - [[Feature: Shared Review Relay]] — WebSocket relay for post-game shared review: navigation sync, peer annotation arrows, and collaborative analysis
 - [[Feature: Chess960 Multiplayer]] — server-side Chess960 FEN generation for multiplayer games with preference-based matchmaking
+- [[Feature: Random Color Assignment]] — randomly assign white/black when the second player joins a private room (50/50)
 
 ## User Management
 - [[Feature: User Accounts]] — local auth (bcrypt + JWT), user profiles with Glicko-2 ratings, friends system, settings sync, game-to-user linking
