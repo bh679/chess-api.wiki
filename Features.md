@@ -30,6 +30,7 @@ Comprehensive documentation of all implemented features in the chess-api server.
 - [[Feature: Random Color Assignment]] — randomly assign white/black when the second player joins a private room (50/50)
 - [[Feature: ICE Servers Endpoint]] — `GET /api/chess/ice-servers` returns STUN servers by default; with `TURN_SECRET`+`TURN_URL` env vars, generates short-lived HMAC-SHA1 TURN credentials (coturn REST API format) for NAT traversal
 - [[Feature: Name Change Relay]] — WebSocket relay for real-time player name changes between multiplayer opponents via `relaySignaling()`
+- [[Feature: Multiplayer Reconnection]] — enhanced auth_ok with room membership status and application-level heartbeat for reliable reconnection
 
 ## User Management
 - [[Feature: User Accounts]] — local auth (bcrypt + JWT), user profiles with Glicko-2 ratings, friends system, settings sync, game-to-user linking
