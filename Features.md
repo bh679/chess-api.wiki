@@ -37,5 +37,8 @@ Comprehensive documentation of all implemented features in the chess-api server.
 ## Observability
 - [[Feature: Game Error Reports]] — diagnostic event pipeline for debugging production issues: client-side event collection, SQLite storage with 30-day retention, REST API for querying by game/room/session
 
+## Data Integrity
+- [[Feature: Result Format Standardization]] — normalize game results to chess notation with startup migration
+
 ## Client Serving
 - [[Feature: SPA Catch-All]] — serve index.html for non-API paths in dev mode, enabling client-side routing
