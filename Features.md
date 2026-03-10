@@ -39,6 +39,7 @@ Comprehensive documentation of all implemented features in the chess-api server.
 ## Observability
 - [[Feature: Game Error Reports]] — diagnostic event pipeline for debugging production issues: client-side event collection, SQLite storage with 30-day retention, REST API for querying by game/room/session
 - [[Feature: Recent Game Diagnostics Endpoint]] — `GET /api/chess/diagnostics/recent` returns diagnostics for the most recently played game without needing a game ID
+- [[Feature: Diagnostics HTML View]] — content negotiation on all diagnostics endpoints: browsers receive a styled per-session HTML report; API clients receive JSON unchanged
 
 ## Data Integrity
 - [[Feature: Result Format Standardization]] — normalize game results to chess notation with startup migration
