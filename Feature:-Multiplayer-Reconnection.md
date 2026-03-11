@@ -24,9 +24,22 @@ No new REST endpoints. Changes are WebSocket-only.
 
 ### File: `ws.js`
 
-On authentication, the server checks whether the session has an existing room (via `rooms.getRoomForSession(sessionId)`). If a room exists and is in `playing` or `waiting` status, it attempts to rejoin via `rooms.joinRoom()`. The `auth_ok` response includes `inRoom: true/false` and the `roomId` if applicable.
+On authentication, the server checks whether the session has an existing room. It first tries `rooms.getRoomForSession(sessionId)` (O(1) map lookup). If that returns null, it falls back to `rooms.findRoomBySession(sessionId)` which scans all active rooms. This fallback handles edge cases where the `sessionRooms` mapping is transiently lost (e.g., WS lifecycle event ordering on mobile Safari). If a room is found and is in `playing` or `waiting` status, it rejoins via `rooms.joinRoom()`. The `auth_ok` response includes `inRoom: true/false` and the `roomId`.
 
 The `ping` message handler echoes back a `pong` with the same timestamp, allowing the client to measure round-trip time and detect stale connections.
+
+### File: `rooms.js`
+
+**`findRoomBySession(sessionId)`** — fallback room lookup that iterates all active rooms checking `room.white?.sessionId` and `room.black?.sessionId`. Also restores the `sessionRooms` mapping when found, preventing future lookup failures.
+
+**`attemptReconnect()`** — also calls `sessionRooms.set(sessionId, room.id)` as a defensive restore after reconnecting a player, ensuring subsequent move validation works correctly.
+
+## Resilience Against sessionRooms Loss
+
+The `sessionRooms` Map is the primary session→room index. In rare cases (observed in Game 630: iPhone Safari WS dropout for 1.1s), this mapping may be missing despite the room still being active. The fix adds two layers of resilience:
+
+1. **Fallback scan** (`findRoomBySession`) — guarantees the player is found even if the fast lookup fails
+2. **Defensive restore** — `sessionRooms.set()` in both `findRoomBySession` and `attemptReconnect` repairs the mapping for future use
 
 ## Configuration
 
@@ -35,4 +48,5 @@ No new environment variables or configuration options.
 ## Integration
 
 - **Client `multiplayer.js`** — reads `auth_ok.inRoom` to determine reconnection success; sends `ping` every 15 seconds for keepalive.
-- **`rooms.js`** — existing `attemptReconnect()` and `getRoomForSession()` functions handle the server-side room state restoration.
+- **Client `app.js`** — when `inRoom: false` during an active game, tries `mp.joinRoom(mp.roomId)` as a last resort before showing "connection lost".
+- **`rooms.js`** — `attemptReconnect()`, `getRoomForSession()`, and `findRoomBySession()` functions handle server-side room state restoration.
