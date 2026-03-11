@@ -23,6 +23,7 @@ Comprehensive documentation of all implemented features in the chess-api server.
 
 ## Real-time Communication
 - [[Feature: Live Multiplayer]] — WebSocket server for real-time multiplayer chess with room management, matchmaking, and server-authoritative game state
+- [[Feature: Pre-Game Settings Lobby]] — lobby phase inserted between room join and game start; both players negotiate settings, ready state, and odds TC before `startGameFromLobby` fires
 - [[Feature: Video Call Mode]] — WebRTC signaling relay and video-aware matchmaking for live video calls during games
 - [[Feature: Active Games & Pending Challenges]] — per-session room tracking, 30-minute grace period, REST and WebSocket APIs for listing and cancelling rooms
 - [[Feature: Shared Review Relay]] — WebSocket relay for post-game shared review: navigation sync, peer annotation arrows, and collaborative analysis
