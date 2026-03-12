@@ -46,6 +46,7 @@ Comprehensive documentation of all implemented features in the chess-api server.
 - [[Feature: Dashboard Game Moves Filter Pills]] — game moves panel and interactive category filter pills in the diagnostics dashboard
 - [[Feature: Issue Reporting API]] — REST endpoints for creating and updating issue reports; `issue_reports` table with categories, description, auto-detected flag; integrated into diagnostics dashboard and JSON responses
 - [[Feature: White Pills for Issue Reports]] — game pills in the diagnostics sidebar render in white when the game has user-submitted issue reports, making flagged games immediately identifiable
+- [[Feature: Lobby Diagnostics Report]] — lobby-only sessions (no game started) appear in the diagnostics dashboard nav via `getDiagnosticsLobbyOnlyRooms()`; `?roomCode=` param on GET /diagnostics renders a room-scoped HTML view with issue reports
 
 ## Data Integrity
 - [[Feature: Result Format Standardization]] — normalize game results to chess notation with startup migration
