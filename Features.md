@@ -45,6 +45,7 @@ Comprehensive documentation of all implemented features in the chess-api server.
 - [[Feature: Diagnostics Game Pill Colors]] — color-coded game selection pills in the diagnostics dashboard: green (complete), yellow (abandoned/short), red (connection failure), blue (ongoing with per-player connection dots)
 - [[Feature: Dashboard Game Moves Filter Pills]] — game moves panel and interactive category filter pills in the diagnostics dashboard
 - [[Feature: Issue Reporting API]] — REST endpoints for creating and updating issue reports; `issue_reports` table with categories, description, auto-detected flag; integrated into diagnostics dashboard and JSON responses
+- [[Feature: White Pills for Issue Reports]] — game pills in the diagnostics sidebar render in white when the game has user-submitted issue reports, making flagged games immediately identifiable
 
 ## Data Integrity
 - [[Feature: Result Format Standardization]] — normalize game results to chess notation with startup migration
