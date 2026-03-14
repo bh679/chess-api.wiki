@@ -51,6 +51,9 @@ Comprehensive documentation of all implemented features in the chess-api server.
 - [[Feature: Lobby Diagnostics Report]] — lobby-only sessions (no game started) appear in the diagnostics dashboard nav via `getDiagnosticsLobbyOnlyRooms()`; `?roomCode=` param on GET /diagnostics renders a room-scoped HTML view with issue reports
 - [[Feature: TURN Server Diagnostics]] — ICE servers endpoint returns `turnProvider` field identifying which TURN credential mode is active; diagnostics dashboard displays the provider in the TURN status label
 
+## Security
+- [[Feature: Input Validation]] — centralised validators for FEN, SAN, time control, room codes, and pagination; reject malformed requests at route entry points with 400 before any DB access
+
 ## Data Integrity
 - [[Feature: Result Format Standardization]] — normalize game results to chess notation with startup migration
 
