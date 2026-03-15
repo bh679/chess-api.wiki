@@ -59,3 +59,6 @@ Comprehensive documentation of all implemented features in the chess-api server.
 
 ## Client Serving
 - [[Feature: SPA Catch-All]] — serve index.html for non-API paths in dev mode, enabling client-side routing
+
+## Bug Fixes
+- [[Feature: Rematch Fix]] — fresh room created per rematch instead of in-place reset; new room ID, clean state, old room deleted
