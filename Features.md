@@ -62,3 +62,6 @@ Comprehensive documentation of all implemented features in the chess-api server.
 
 ## Bug Fixes
 - [[Feature: Rematch Fix]] — fresh room created per rematch instead of in-place reset; new room ID, clean state, old room deleted
+
+## Multiplayer
+- [[Feature: Open Game Names]] — `updatePlayerName()` persists host name changes to room memory; `name_change` WS handler broadcasts updated `public_rooms_list` to all clients when room is public waiting; `listPublicRooms()` now includes `camMode`
